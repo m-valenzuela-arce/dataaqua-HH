@@ -1,0 +1,14 @@
+# Ambiente para el cálculo de Huella Hídrica (DataAqua)
+# Crear:   conda env create -f environment.yml
+# Kernel:  python -m ipykernel install --user --name DataAqua --display-name "DataAqua"
+name: DataAqua
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas=3.0.1        # versión con la que se validó la corrida nov-2026
+  - numpy=2.4.2
+  - openpyxl            # leer diccionarios .xlsx
+  - requests            # descarga NASA POWER / OpenTopoData (Utilidades)
+  - matplotlib          # gráficas
+  - ipykernel           # para usarlo como kernel de Jupyter

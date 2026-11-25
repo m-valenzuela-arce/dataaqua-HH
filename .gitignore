@@ -1,0 +1,18 @@
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Salidas diarias (se regeneran al correr el notebook 01)
+salidas/eto_diaria_por_ciclo/
+
+# MLflow local (se configura aparte)
+mlruns/
+mlartifacts/
+*.db
+
+# Sistema / editores
+.DS_Store
+.vscode/
+*.log
+*~
